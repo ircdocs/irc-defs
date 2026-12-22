@@ -2903,6 +2903,7 @@ values:
             the original one.
             The target channel is usually configured with +f (eg. Charybdis)
             or +L (eg. Unreal)
+        format: "<client> <channel> <destination> :<reason>"
         conflict: true
 
     -
